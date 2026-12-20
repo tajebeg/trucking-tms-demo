@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ntre · Demo</title>
+  <meta name="description" content="Interactive transportation management prototype with fictional demo data.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0b1b33">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/app.css">
+  <script>
+    // Apply the saved theme before first paint to avoid a light flash in dark mode.
+    try { var p = JSON.parse(localStorage.getItem('wt-demo-prefs-v1') || '{}'); var t = p.theme || 'system';
+      if (t === 'system') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <div id="app"><div class="boot">Loading demo…</div></div>
+  <noscript><p style="padding:2rem;font-family:sans-serif">This demo needs JavaScript enabled.</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
